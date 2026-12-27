@@ -17,3 +17,11 @@ Projeto desenvolvido durante o curso *Profissão: Analista de Dados (EBAC)* util
 - *Normalização Min-Max:* Escala de 0 a 1 sobre preços entre *R$ 1,30* e *R$ 80,28*.
 - *Ativos em evidência:* Maior volume financeiro em *VALE3* (*R$ 6.735,71) e maior volume de operações em **WEGE3* (*121*).
 - *Indicadores gerais:* Média de *R$ 25,45, mediana de **R$ 19,25* e moda de *10,71*.
+
+## 🖼️ Prévia
+![Contagem de Stiker](Prints/Captura%20de%20tela%202026-12-27%20171644.png)
+![Cliente lucro prejuízo](Prints/Captura%20de%20tela%202026-12-27%20171743.png)
+![SUM de Preço](Prints/Captura%20de%20tela%202026-12-27%20171809.png)
+![Comparativo de Operações](Prints/Captura%20de%20tela%202026-12-27%20171838.png)
+![Distribuição / Desvio Padrão](Prints/Captura%20de%20tela%202026-12-27%20171913.png)
+![Mês e Contagem de Operações](Prints/Captura%20de%20tela%202026-12-27%20171934.png)
